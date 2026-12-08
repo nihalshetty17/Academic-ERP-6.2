@@ -1,0 +1,28 @@
+backend/target/
+backend/env.sh
+frontend/node_modules/
+frontend/dist/
+
+# Secrets
+**/env.sh
+**/.env
+**/.env.*
+!**/.env.example
+
+# Java / Spring Boot
+**/target/
+**/*.class
+**/*.log
+
+# React / Node
+**/node_modules/
+**/dist/
+**/coverage/
+
+# IDE and operating system
+.DS_Store
+.idea/
+*.iml
+
+# Local backups
+**/*.bak

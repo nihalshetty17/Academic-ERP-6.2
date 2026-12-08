@@ -1,0 +1,7 @@
+target/
+env.sh
+*.log
+.idea/
+*.iml
+.vscode/
+env.sh
